@@ -2,7 +2,7 @@
 
 ![NIAS Banner schmall](https://github.com/TeichArmband35/nias-logos/blob/main/Logos/NIASbanner.png)
 
-The core system of NIAS (aka. Notfall- Informations und Alarmsystem), handling every NINA API required to have information such as severity, instructions and much more. Intented for programmers being lazy and using this code instead of writing every API call for NINA.
+The core system of NIAS (aka. Notfall- Informations und Alarmsystem), handling every NINA API required to get information such as severity, instructions and much more. Intented for programmers being lazy and using this code instead of writing every API call for NINA.
 
 ### Important notice
 **You are allowed to use NIAS-Systems for private and/or non-commercial use. Using NIAS-Systems for commercial purposes is strictly prohibited. All NIAS-Systems are made to help people access information about warnings and to support the BBK; all NIAS-Systems are made for civil defense use.
